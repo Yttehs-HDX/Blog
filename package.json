@@ -39,7 +39,7 @@
     "got": "11.8.6",
     "http-cache-semantics": "4.1.1",
     "semver-regex": "3.1.4",
-    "tar": "7.5.18",
+    "tar": "8.1.2",
     "trim-newlines": "3.0.1",
     "uuid": "11.1.1"
   }
