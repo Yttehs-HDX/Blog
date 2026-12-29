@@ -14,7 +14,7 @@
       link: https://cwmwebsec.icu/
       description: 晨未眠的博客
       avatar: https://cwmwebsec.icu/images/avatar.png
-    - name: Eviarch's blog
+    - name: Eviarch's Blog
       link: https://blog.eviarch.com/
       description: 死は生の裏返しである
       avatar: https://avatars.githubusercontent.com/u/148052580?v=4
@@ -26,6 +26,10 @@
       link: https://www.hdq66.site/
       description: Life & Study
       avatar: https://www.hdq66.site/images/favicon.ico
+    - name: pancake's Blog
+      link: https://3kacnap.github.io/
+      description: "null"
+      avatar: https://avatars.githubusercontent.com/u/88440719?v=4
     - name: 旖旎若鸿的博客
       link: https://blog.atago.moe/
       description: 驻足现实，仰望星空，率性而活
